@@ -132,6 +132,7 @@ enum { USBH_MSG_NONE, USBH_MSG_ON, USBH_MSG_OFF, USBH_MSG_MIDI, USBH_MSG_NOMIDI,
 void plat_usb_host(int on);
 int plat_usb_host_state(void);
 int plat_usb_host_msg(void);
+uint32_t plat_usb_host_diag(void);
 int plat_usb_lost(void);
 /* the connected device's product string, as it names itself ("Launchkey Mini MK3 MIDI"): ASCII, other characters as
  * '?', at most 31; "" while nothing is connected, and for a device without one. Built for an app with

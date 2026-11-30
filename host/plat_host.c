@@ -395,6 +395,7 @@ int plat_usb_host_msg(void)
     uhs.msg = USBH_MSG_NONE;
     return m;
 }
+uint32_t plat_usb_host_diag(void) { return 0; }
 int plat_usb_lost(void)
 {
     usbh_step();
