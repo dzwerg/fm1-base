@@ -81,8 +81,8 @@ static const uint8_t profile_data[] = {
 #define ATT_RAM_BUFSIZE      (ATT_CTRL_BLOCK_SIZE + ATT_LOCAL_MTU_SIZE + ATT_SEND_CBUF_SIZE)
 static u8 att_ram_buffer[ATT_RAM_BUFSIZE] __attribute__((aligned(4)));
 
-static char gap_device_name[10];                 /* "FM-1 1F2D" (bt_ble_init): two FM-1s on one computer told apart */
-#define GAP_NAME_LEN 9u
+static char gap_device_name[12];                 /* "FM-1 1F2D" (bt_ble_init): two FM-1s on one computer told apart */
+#define GAP_NAME_LEN 11u
 #define GAP_NAME_SHORT 4u                        /* "FM-1": what the advertising holds, its full name in the scan response */
 #if BLE_MIDI_CENTRAL
 #define ROLE_SERVER 0                            /* the SDK's MULTI_ROLE_SLAVE / MASTER */

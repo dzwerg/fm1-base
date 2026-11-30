@@ -15,7 +15,7 @@
  *
  * Part of radio.c (the unity build). */
 #ifndef BLE_DEVICE_NAME
-#define BLE_DEVICE_NAME "FM-1"                    /* "FM-1 XXXX", XXXX this FM-1's own (own_addr), as JieLi's build named it */
+#define BLE_DEVICE_NAME "keySTEP ONE"                    /* "FM-1 XXXX", XXXX this FM-1's own (own_addr), as JieLi's build named it */
 #endif
 #if FM1B_BLE_CENTRAL && !defined(BLE_CENTRAL)
 #define BLE_CENTRAL 1

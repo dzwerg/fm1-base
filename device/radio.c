@@ -301,23 +301,7 @@ const uint8_t *bt_get_mac_addr(void)
  * store; no ID (a part that does not answer), from the BT address */
 void ble_midi_name(char *name)
 {
-    static const char hex[] = "0123456789ABCDEF";
-    const uint8_t *u = plat_chip_uid();
-    uint32_t h = 2166136261u, i = 1;
-    while (u && i < 16u && u[i] == u[0])          /* all FF or all 0: no ID */
-        i++;
-    if (u && i < 16u) {
-        for (i = 0; i < 16u; i++)
-            h = (h ^ u[i]) * 16777619u;
-        h ^= h >> 16;
-    } else {
-        u = bt_get_mac_addr();
-        h = (uint32_t)u[4] << 8 | u[5];
-    }
-    name[0] = 'F', name[1] = 'M', name[2] = '-', name[3] = '1', name[4] = ' ';
-    for (i = 0; i < 4u; i++)
-        name[5 + i] = hex[h >> (12u - 4u * i) & 15u];
-    name[9] = 0;
+    memcpy(name, "keySTEP ONE", sizeof("keySTEP ONE"));
 }
 #endif
 

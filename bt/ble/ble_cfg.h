@@ -20,7 +20,7 @@
                                           * editors match /felucca|optimist/i) */
 #endif
 #ifndef BLE_NAME_HEX
-#define BLE_NAME_HEX 1                   /* 1: " XXXX" after BLE_DEVICE_NAME; 0: the name as it is */
+#define BLE_NAME_HEX 0                   /* 1: " XXXX" after BLE_DEVICE_NAME; 0: the name as it is */
 #endif
 #ifndef BLE_APPEARANCE
 #define BLE_APPEARANCE 0x0000u           /* GAP Appearance: 0 = unknown (no category is claimed) */

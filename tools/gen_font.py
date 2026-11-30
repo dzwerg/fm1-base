@@ -59,6 +59,15 @@ FONTSETS = {
                ("L", "ChakraPetch-Bold.ttf", 29, 1, False, 32, 95)],
 }
 import os  # noqa: E402
+FONTSETS["keystep_intertight"] = [
+    ("T",  "InterTight[wght].ttf@wght=500", 10, 1, False, 32, 95),
+    ("XS", "InterTight[wght].ttf@wght=400", 12, 1, False, 32, 126),
+    ("S",  "InterTight[wght].ttf@wght=500", 15, 1, False, 32, 126),
+    ("B",  "InterTight[wght].ttf@wght=600", 15, 1, False, 32, 126),
+    ("M",  "InterTight[wght].ttf@wght=600", 28, 1, False, 32, 95),
+    ("L",  "InterTight[wght].ttf@wght=600", 28, 1, False, 32, 95),
+]
+
 FONTSET = os.environ.get("X0X_FONTSET", "barlow")    # the others need X0X_FONT_DIRS (not in assets/)
 FONTDIRS = [Path(p) for p in os.environ.get("X0X_FONT_DIRS", "").split(":") if p]
 SIZES = FONTSETS[FONTSET]
