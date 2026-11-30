@@ -282,10 +282,12 @@ void plat_midi_out(uint32_t pkt) { plat_midi_send(pkt, TO_USB); }
 void plat_usb_host(int on) { usb_host_switch((uint32_t)(on != 0)); }
 int plat_usb_host_state(void) { return !usb_host_active() ? USBH_OFF : usb_host_connected() ? USBH_CONNECTED : USBH_LOOKING; }
 int plat_usb_host_msg(void) { return (int)usb_host_message(); }
+uint32_t plat_usb_host_diag(void) { return usb_host_diag(); }
 #else
 void plat_usb_host(int on) { (void)on; }
 int plat_usb_host_state(void) { return USBH_OFF; }
 int plat_usb_host_msg(void) { return USBH_MSG_NONE; }
+uint32_t plat_usb_host_diag(void) { return 0; }
 #endif
 int plat_usb_lost(void)
 {

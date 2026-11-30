@@ -1,3 +1,6 @@
+#ifndef _POSIX_C_SOURCE
+#define _POSIX_C_SOURCE 200809L
+#endif
 /* SPDX-License-Identifier: MPL-2.0
  * Copyright (C) 2026 Charles Vestal */
 /* fm1-base on the host: the whole app (UI, engine, saved state) against a simulated FM-1 driven by a script.
@@ -284,6 +287,7 @@ void plat_midi_send(uint32_t pkt, uint32_t to)
 void plat_usb_host(int on) { (void)on; }
 int plat_usb_host_state(void) { return USBH_OFF; }
 int plat_usb_host_msg(void) { return USBH_MSG_NONE; }
+uint32_t plat_usb_host_diag(void) { return 0; }
 int plat_usb_lost(void) { return 0; }
 
 /* Bluetooth (FM1B_BLE): a stand-in for the stack, ready a second after the start, and its log */

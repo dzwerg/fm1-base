@@ -85,6 +85,7 @@ enum { USBH_MSG_NONE, USBH_MSG_ON, USBH_MSG_OFF, USBH_MSG_MIDI, USBH_MSG_NOMIDI,
 void plat_usb_host(int on);
 int plat_usb_host_state(void);
 int plat_usb_host_msg(void);
+uint32_t plat_usb_host_diag(void);  /* stage | signed error byte<<8 | attempts<<16 */
 int plat_usb_lost(void);
 uint32_t plat_midi_count(int port, int out);   /* messages through port PORT_* since the start (out: sent), real-time (clock...) left out */
 uint32_t plat_midi_ago(int port, int out);     /* ms since the last one (0xFFFFFFFF: none yet) */
